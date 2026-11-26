@@ -1,0 +1,14 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "extends": "./typedoc.json",
+  "plugin": ["typedoc-plugin-markdown"],
+  "out": "docs/api-md",
+  "outputFileStrategy": "modules",
+  "entryFileName": "index.md",
+  "hideBreadcrumbs": false,
+  "hidePageHeader": false,
+  "useCodeBlocks": true,
+  "expandObjects": true,
+  "indexFormat": "table",
+  "parametersFormat": "table"
+}
