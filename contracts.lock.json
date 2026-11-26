@@ -1,0 +1,8 @@
+{
+  "packages/contracts/src/ids.ts": "d67ced7ac8abbb386255b8779907f85ba4e0bb8ffb74115cbd94bcfd8e439a4d",
+  "packages/contracts/src/index.ts": "3a95712ff7b18105eb371c8445367d872e8e63499c08e52d00ac35f748a919b1",
+  "packages/contracts/src/result.ts": "a17d7e9872ca403878dd4dc91e7eff9166a8017c1112a18fd36ffd2710b7cd96",
+  "packages/contracts/src/time.ts": "3b74ee330a9de1427df29cfea43a1ffdcf794e0ca4847161efb05d3355de345b",
+  "packages/contracts/src/units.ts": "987c7ae7f5d0715fcbe660dd990a255f271dfb0a75a68676fa31c8aac89b6d36",
+  "packages/contracts/src/world-pulse.ts": "c2644074d27d8986c8ef802ec29f87413ad30d9843edf55276480c9ae47b4dfc"
+}

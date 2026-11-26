@@ -9,8 +9,10 @@
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",
+    "check:contracts": "node scripts/check-contracts-lock.mjs",
     "check:walls": "node scripts/check-walls.mjs",
-    "check": "npm run check:walls && npm run typecheck",
+    "check": "npm run check:contracts && npm run check:walls && npm run typecheck",
+    "lock:contracts": "node scripts/check-contracts-lock.mjs --write",
     "docs": "npm run docs:html && npm run docs:md",
     "docs:html": "typedoc --options typedoc.json",
     "docs:md": "typedoc --options typedoc.markdown.json"
