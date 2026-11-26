@@ -31,5 +31,5 @@
       "@sim/schemas": ["packages/schemas/src/index.ts"]
     }
   },
-  "include": ["packages/*/src/**/*.ts"]
+  "include": ["packages/*/src/**/*.ts", "tests/**/*.ts"]
 }

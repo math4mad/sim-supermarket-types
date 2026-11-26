@@ -1,0 +1,13 @@
+{
+  "name": "@sim/analytics",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@sim/contracts": "0.1.0",
+    "@sim/commerce": "0.1.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@sim/schemas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@sim/contracts": "0.1.0",
+    "@sim/dataworld": "0.1.0",
+    "@sim/world": "0.1.0",
+    "zod": "4.6.7"
+  }
+}
