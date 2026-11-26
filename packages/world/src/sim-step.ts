@@ -3,6 +3,8 @@
  *
  * 把「脉冲 → 决策 → 事件 → 新状态」打包成一个可存档、可 diff 的单元。
  * 注意 pulse 的类型是 BusinessPulse：审计字段在这一步之前已被切掉。
+ *
+ * @packageDocumentation
  */
 
 import type { BusinessPulse, SimTime } from '@sim/contracts';

@@ -3,6 +3,8 @@
  *
  * 对齐真实产品链路：抓拍 → 识别(品类+置信度) → 高置信自动出价
  * / 低置信人工确认 → 打印价签。错例回流是这一层的核心资产。
+ *
+ * @packageDocumentation
  */
 
 import type { Money, Quantity, RealDate, SkuId, StoreId } from '@sim/contracts';

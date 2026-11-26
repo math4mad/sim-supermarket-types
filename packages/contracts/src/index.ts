@@ -1,3 +1,9 @@
+/**
+ * @sim/contracts 包入口
+ *
+ * @packageDocumentation
+ */
+
 export * from './ids.js';
 export * from './units.js';
 export * from './time.js';

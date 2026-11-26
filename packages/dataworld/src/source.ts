@@ -7,6 +7,8 @@
  *
  * 两种模式在类型上完全一样，只是 NewsSignal[] 的来源不同。
  * 这正是「可复现」与「真演化」能共存的原因：自由感知跑完落盘，就变成下一轮的冻结轨道。
+ *
+ * @packageDocumentation
  */
 
 import type { NewsSignalId, PulseSource } from '@sim/contracts';

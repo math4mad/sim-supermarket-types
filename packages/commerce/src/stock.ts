@@ -7,6 +7,8 @@
  *
  * 当前库存只是缓存，随时可以用流水重算校验。
  * 每条流水都带 before / after，对账时能定位「哪一笔开始错的」。
+ *
+ * @packageDocumentation
  */
 
 import type {

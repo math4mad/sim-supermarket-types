@@ -3,6 +3,8 @@
  *
  * 输出形状同时可以「回填」到顾客 Agent 的 AffinityRule：
  * 分析结果不只是报表，它还改变下一轮模拟里的顾客行为。
+ *
+ * @packageDocumentation
  */
 
 import type { Money, SkuId, TimeWindow } from '@sim/contracts';

@@ -3,6 +3,8 @@
  *
  * 预测结果必须带「来源模型 + 训练窗口」，否则无法回答
  * 「这个预测是拿什么算出来的」，也无法做模型对照。
+ *
+ * @packageDocumentation
  */
 
 import type { RealDate, SkuId, TimeWindow } from '@sim/contracts';

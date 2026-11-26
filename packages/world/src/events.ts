@@ -9,6 +9,8 @@
  *   - 事件是「已经发生的事实」，用过去式命名。
  *   - 事件不携带「为什么」，只携带「发生了什么」。为什么在 Decision 里。
  *   - 每个事件都有 seq。seq 连续、单调，是回放与幂等的锚点。
+ *
+ * @packageDocumentation
  */
 
 import type {

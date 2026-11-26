@@ -1,3 +1,9 @@
+/**
+ * @sim/commerce 包入口
+ *
+ * @packageDocumentation
+ */
+
 export * from './cart.js';
 export * from './sale.js';
 export * from './purchase.js';

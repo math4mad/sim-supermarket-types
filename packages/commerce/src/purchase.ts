@@ -7,6 +7,8 @@
  * 状态机（非法转移由领域层拒绝）：
  *   draft → submitted → approved → partially_received → received
  *      ↘ cancelled
+ *
+ * @packageDocumentation
  */
 
 import type {

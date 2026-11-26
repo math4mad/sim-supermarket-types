@@ -3,6 +3,8 @@
  *
  * 全部使用 transform 转成 branded 类型：解析出口就是领域类型，
  * 不需要在调用处再手写一次 as。
+ *
+ * @packageDocumentation
  */
 
 import { z } from 'zod';

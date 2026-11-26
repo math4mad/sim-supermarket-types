@@ -3,6 +3,8 @@
  *
  * 每个 3D 对象都能对应一个真实实体，不做纯装饰。
  * 这一层描述「东西在哪」，不描述「怎么画」；画法在 view-model.ts。
+ *
+ * @packageDocumentation
  */
 
 import type { Quantity, RealDate, StoreId } from '@sim/contracts';

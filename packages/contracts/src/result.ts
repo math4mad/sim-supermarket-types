@@ -3,6 +3,8 @@
  *
  * 领域层不抛异常表达「可预期的失败」（库存不足、单据状态非法），
  * 用 Result 让调用方必须显式分支。异常只留给真正的 bug。
+ *
+ * @packageDocumentation
  */
 
 export type Result<T, E = string> =

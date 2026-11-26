@@ -2,6 +2,8 @@
  * view/dashboard.ts —— Boss / Manager 看板的视图契约
  *
  * 看板只消费分析层的投影，不直接读事件流；这样换图表库不会牵动业务。
+ *
+ * @packageDocumentation
  */
 
 import type { Money, RealDate } from '@sim/contracts';

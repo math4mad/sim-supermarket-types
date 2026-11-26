@@ -1,5 +1,7 @@
 /**
  * analytics/report.ts —— 报表（数据科学的入口）· 吸收 _1
+ *
+ * @packageDocumentation
  */
 
 import type { Money, Quantity, RealDate, SkuId, StoreId } from '@sim/contracts';

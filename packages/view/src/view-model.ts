@@ -3,6 +3,8 @@
  *
  * 视图模型不持有业务事实，只持有「怎么画」。业务事实从投影层来。
  * 同一批对象，多个视图：商品 → 货位 → 可渲染 mesh。
+ *
+ * @packageDocumentation
  */
 
 import type { SkuId } from '@sim/contracts';

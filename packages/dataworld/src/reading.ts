@@ -15,6 +15,8 @@
  * 3. confidence ≠ strength。
  *    strength  ：这件事本身影响多大
  *    confidence：Agent 对「我判断对了」有多大把握
+ *
+ * @packageDocumentation
  */
 
 import type {

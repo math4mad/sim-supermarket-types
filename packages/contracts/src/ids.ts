@@ -4,6 +4,8 @@
  * 为什么 ID 要用 brand 而不是裸 string：
  *   把 SkuId 传给需要 SaleId 的函数，是这类系统最常见、编译器最该抓住的错误。
  *   品牌类型在运行时零成本，只在类型层记住这个 string 的来历。
+ *
+ * @packageDocumentation
  */
 
 /** 品牌类型：运行时无成本，只在类型层留下出处。 */

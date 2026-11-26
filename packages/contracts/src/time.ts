@@ -8,6 +8,8 @@
  * Onset 是本项目最重要的发现之一：冲击不是瞬时传导的。
  *   运价涨 → 供应商报价涨 → 进货成本涨 → 售价调整 → 顾客反应，每一棒都有延迟。
  *   没有 lag 字段，模型永远比现实早反应。所以它被提升为跨墙的一等公民。
+ *
+ * @packageDocumentation
  */
 
 import type { Brand } from './ids.js';

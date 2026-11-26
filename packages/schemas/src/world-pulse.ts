@@ -1,5 +1,7 @@
 /**
  * schemas/world-pulse.ts —— 跨墙契约的运行时闸门
+ *
+ * @packageDocumentation
  */
 
 import { z } from 'zod';

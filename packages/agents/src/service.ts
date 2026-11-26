@@ -3,6 +3,8 @@
  *
  * 设计原则：决策机制 = 意图识别 + 工具选择 + 结果整合。
  * 工具定义来自 tools.ts，保证客服与系统能力同源。
+ *
+ * @packageDocumentation
  */
 
 import type { RealDate } from '@sim/contracts';

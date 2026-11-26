@@ -3,6 +3,8 @@
  *
  * 会员是「顾客 Agent 在超市侧的投影」：真实顾客行为由 agents/consumer 生成，
  * 这里只存超市知道的那部分。
+ *
+ * @packageDocumentation
  */
 
 import type { MemberId, Money, RealDate, SimTime } from '@sim/contracts';

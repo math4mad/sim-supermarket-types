@@ -1,3 +1,9 @@
+/**
+ * @sim/analytics 包入口
+ *
+ * @packageDocumentation
+ */
+
 export * from './report.js';
 export * from './kpi.js';
 export * from './query.js';

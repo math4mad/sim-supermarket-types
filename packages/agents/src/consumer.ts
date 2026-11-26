@@ -4,6 +4,8 @@
  * 虚拟顾客不是随机数发生器。它有倾向：预算、价格敏感度、品牌忠诚、尝鲜度、
  * 冲动率、饮食约束、常买品类。这些参数不是「配置」，是「自变量」：
  * 改一组参数，就能跑一次「如果这家店的顾客更价格敏感，促销还划算吗」的实验。
+ *
+ * @packageDocumentation
  */
 
 import type { CategoryCode, Money, Quantity, SimTime, SkuId, VisitId } from '@sim/contracts';

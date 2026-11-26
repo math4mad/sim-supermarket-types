@@ -6,6 +6,8 @@
  *
  * 把购物车建成事件流而不是可变对象：Cart 是 CartEvent[] 的折叠结果，
  * 这样「用户在第 3 分钟删掉了酸奶」这种信息不会丢。
+ *
+ * @packageDocumentation
  */
 
 import type {

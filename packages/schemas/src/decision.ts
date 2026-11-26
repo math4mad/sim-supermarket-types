@@ -6,6 +6,8 @@
  *
  * effect 不在 draft 里：把意图翻译成状态变化是 apply() 的职责，
  * 不能让模型直接写「库存 -10」。模型可以建议，系统负责执行与校验。
+ *
+ * @packageDocumentation
  */
 
 import { z } from 'zod';

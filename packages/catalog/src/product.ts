@@ -10,6 +10,8 @@
  *   - 库存：每分钟变 → 事件流的结果（commerce/stock + world/events）
  *
  * 把它们塞进一个对象，等于让「商品改名」和「卖出一瓶水」争同一个写锁。
+ *
+ * @packageDocumentation
  */
 
 import type {

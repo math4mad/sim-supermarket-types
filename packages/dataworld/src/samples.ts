@@ -4,6 +4,8 @@
  * 用真材料试类型，比空想靠谱。这三条样本是锚点集的原始出处，
  * 也是「Reading 这个 union 撑不撑得住真实噪声」的物证。
  * 它们同时充当回归样例：类型改了，这里会先红。
+ *
+ * @packageDocumentation
  */
 
 import type {

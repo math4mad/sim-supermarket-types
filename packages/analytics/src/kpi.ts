@@ -3,6 +3,8 @@
  *
  * KPI 是可版本化的口径，不是散落在代码里的数字：改口径 = 新增一个版本，
  * 历史报表才能解释「为什么昨天的毛利率和今天不一样」。
+ *
+ * @packageDocumentation
  */
 
 import type { RealDate, TimeWindow } from '@sim/contracts';

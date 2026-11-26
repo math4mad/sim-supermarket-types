@@ -12,6 +12,8 @@
  *
  * 2. 超市世界可以持有 NewsSignalId（溯源用），但永远不能 import NewsSignal。
  *    这条由包边界守：@sim/world 的依赖里没有 @sim/dataworld。
+ *
+ * @packageDocumentation
  */
 
 import type { CategoryCode, NewsSignalId, PulseId } from './ids.js';

@@ -5,6 +5,8 @@
  *   · 作为 LLM 的结构化输出约束
  *   · 作为「墙」的运行时闸门：任何越过 WorldPulse 的东西都要过一遍
  *   · 作为类型漂移的看门狗（见 parity.ts）
+ *
+ * @packageDocumentation
  */
 
 import { z } from 'zod';

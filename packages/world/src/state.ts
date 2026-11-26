@@ -8,6 +8,8 @@
  * 超市世界从此「知道」了原因，所有关于「信息不对称」的教学价值归零。
  *
  * 世界状态 = 事件流折叠的结果（fold(events)）。字段都是「当前值」，历史在 events 里。
+ *
+ * @packageDocumentation
  */
 
 import type { Money, Quantity, SimTime, SkuId } from '@sim/contracts';

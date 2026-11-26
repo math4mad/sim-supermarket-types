@@ -10,9 +10,11 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "check:walls": "node scripts/check-walls.mjs",
-    "check": "npm run check:walls && npm run typecheck"
+    "check": "npm run check:walls && npm run typecheck",
+    "docs": "typedoc"
   },
   "devDependencies": {
+    "typedoc": "^0.28.20",
     "typescript": "5.9.3"
   }
 }

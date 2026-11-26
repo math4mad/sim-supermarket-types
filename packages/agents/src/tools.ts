@@ -3,6 +3,8 @@
  *
  * 每个工具都对应超市里一项真实可查的能力。工具名是闭集：
  * 写错名字在编译期失败，而不是运行时 500。
+ *
+ * @packageDocumentation
  */
 
 export type ToolName =

@@ -8,6 +8,8 @@
  *
  * 刻意的设计：**「不行动」也是一种决策**（intent.kind = 'ignore'）。
  * 只记录行动的系统，会系统性地看不见「什么都没做」这个最重要的事实。
+ *
+ * @packageDocumentation
  */
 
 import type {

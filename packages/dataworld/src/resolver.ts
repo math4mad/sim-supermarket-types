@@ -6,6 +6,8 @@
  *
  * Resolver 是配置，不是代码：改斜率不改类型、不改 Agent；版本化它，
  * 让每条脉冲记住用了哪一版。
+ *
+ * @packageDocumentation
  */
 
 import type { CategoryCode, Ratio } from '@sim/contracts';

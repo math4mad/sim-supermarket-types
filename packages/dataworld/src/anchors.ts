@@ -8,6 +8,8 @@
  *
  * 这一层不是类型，是语料。它必须持续用真实材料喂，并和类型同等对待：
  * 类型会报错，锚点集不会。
+ *
+ * @packageDocumentation
  */
 
 import type { NewsSignalId, ReadingId, SimTime } from '@sim/contracts';

@@ -6,6 +6,8 @@
  *
  * 因此 NewsSignal 必须保留全文。解读的多样性正是这个项目的核心：
  * 同一句「运价上涨 200%」，一家进口食品超市和一家社区小超市读到的东西完全不同。
+ *
+ * @packageDocumentation
  */
 
 import type { NewsSignalId, RealDate } from '@sim/contracts';

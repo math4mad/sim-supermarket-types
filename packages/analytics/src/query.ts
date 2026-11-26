@@ -3,6 +3,8 @@
  *
  * 分析层的输入是「维度 + 指标 + 时间窗」，输出是行集。
  * 不暴露 SQL，也不暴露事件流内部结构；换存储不牵动上层。
+ *
+ * @packageDocumentation
  */
 
 import type { QueryId, TimeWindow } from '@sim/contracts';

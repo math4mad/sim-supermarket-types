@@ -7,6 +7,8 @@
  * 用 Extends 而不是 Equal：zod 解析产物是可变的，而领域类型是 readonly，
  * 「可变 → 只读」的赋值是合法的，所以单向可赋值已足以发现
  * 「schema 漏字段 / 字段类型写错」这类真实漂移。
+ *
+ * @packageDocumentation
  */
 
 import { z } from 'zod';

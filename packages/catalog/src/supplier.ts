@@ -3,6 +3,8 @@
  *
  * 结算方式影响现金流模拟；leadTimeDays 是「冲击传导滞后」在超市侧的物理来源之一：
  * Data World 只给 costPressure，具体多久到货由供应商合同决定。
+ *
+ * @packageDocumentation
  */
 
 import type { Money, SupplierId } from '@sim/contracts';

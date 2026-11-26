@@ -8,6 +8,8 @@
  *   rlBased      强化学习（预留接口，不在此实现）
  *
  * 策略只决定「怎么想」，产出的仍是 world/decision 的 Intent。
+ *
+ * @packageDocumentation
  */
 
 import type { ActorId, CategoryCode, Ratio, StoreId } from '@sim/contracts';

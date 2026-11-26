@@ -1,3 +1,9 @@
+/**
+ * @sim/dataworld 包入口
+ *
+ * @packageDocumentation
+ */
+
 export * from './news.js';
 export * from './reading.js';
 export * from './resolver.js';
