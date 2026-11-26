@@ -17,7 +17,8 @@
     "sync:contract": "node scripts/sync-contract.mjs",
     "docs": "npm run docs:html && npm run docs:md",
     "docs:html": "typedoc --options typedoc.json",
-    "docs:md": "typedoc --options typedoc.markdown.json"
+    "docs:md": "typedoc --options typedoc.markdown.json",
+    "docs:ci": "typedoc --options typedoc.ci.json"
   },
   "devDependencies": {
     "typedoc": "^0.28.20",
