@@ -5,7 +5,7 @@
   "entryPointStrategy": "expand",
   "tsconfig": "./tsconfig.json",
   "out": "docs/api",
-  "readme": "../review.md",
+  "readme": "../../review.md",
   "disableSources": true,
   "includeVersion": true,
   "excludePrivate": true,

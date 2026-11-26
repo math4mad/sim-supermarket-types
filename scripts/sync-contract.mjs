@@ -10,8 +10,8 @@ import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const source = join(root, '..', 'Contract.md');
+const source = join(root, '..', '..', 'Contract.md');
 const target = join(root, 'Contract.md');
 
 await copyFile(source, target);
-console.log('✓ 已同步：../Contract.md → _composer/Contract.md');
+console.log('✓ 已同步：../../Contract.md → _composer/Contract.md');
